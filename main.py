@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-# One line: the honest review my cat would give me as its human:
+"""Write the entry: a one-line, at most 120-character review from a cat rating its human on food, doors, and 3am zoomies."""
 import os
 
-SENTENCE = "Two stars: food's late, my laptop-bed is always taken, doors keep opening, and the 3am zoomies get complaints."
+SENTENCE = "Two stars: food's always late, my laptop-bed is taken, the doors keep opening, and my 3am zoomies get complaints."
 
 
 def main():
